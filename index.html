@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple task planner for organizing daily work." />
+    <title>Task Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Daily organizer</p>
+        <h1>Task Planner</h1>
+      </header>
+
+      <form id="task-form" autocomplete="off">
+        <label class="sr-only" for="task-input">New task</label>
+        <input
+          id="task-input"
+          name="task"
+          type="text"
+          placeholder="What needs to be done?"
+          maxlength="120"
+          required
+        />
+        <button type="submit">Add task</button>
+      </form>
+
+      <p id="task-count" class="task-count" aria-live="polite">0 tasks</p>
+      <ul id="task-list" class="task-list"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
